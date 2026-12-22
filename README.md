@@ -1,12 +1,11 @@
 [![MasterHead](https://github.com/BEPb/BEPb/blob/main/assets/Bottom_up.svg)](https://favourryan.netlify.app)
-<h1 align="center">Hi 👋, MVP / SaaS | Senior Web / Mobile & AI Developer here.</h1>
+<h1 align="center">Hi 👋, AI Training & Evaluation Specialist | LLM Optimization, Code Intelligence & Software Quality Engineering here.</h1>
 
-I'm a software engineer with a fire in my belly and a knack for getting things done. I lead the charge in crafting amazing user experiences from the ground up. 
+I am a Software Engineer specializing in full-stack development, AI technologies, and the engineering of scalable, high-performance software solutions.
 <br>
-Give me a problem, and I'll throw my whole toolbox at it – I'm fluent in both frontend and backend development. 
-This lets me build web apps that are not only stunning to look at but also run like a dream and put users first.
+My expertise spans modern application architecture, frontend and backend engineering, API development, and cross-platform technologies, complemented by hands-on experience in Large Language Models (LLMs), AI code evaluation, model training, and technical quality assessment.
 <br>
-New challenges keep me energized, and I'm always ready to tackle them head-on.
+I combine strong software engineering principles with advanced AI expertise to evaluate, enhance, and deliver intelligent solutions that drive innovation, technical excellence, and measurable business value.
 
 <h1 align="center">💫 My 🌟 SKILLS</h1>
 <p align="center">
