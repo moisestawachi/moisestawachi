@@ -184,16 +184,5 @@ I combine strong software engineering principles with advanced AI expertise to e
 <br>
 </div>
 
-<!-- <h1 align="center">⚡ Github Stats</h1>
-
-| ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=moisestawachi&theme=algolia) | ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=moisestawachi&theme=algolia) |
-| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-|                                           <img  width="450em"   src="https://streak-stats.demolab.com?user=moisestawachi&theme=vue-dark" alt="moisestawachi Streak" />                                           |  <img width="450em" align="center" alt=moisestawachi's Github stats"  src="https://github-readme-stats.vercel.app/api?username=moisestawachi&show_icons=true&count_private=true&theme=vue-dark" />   |
-
-<br/>
-<p align="center"> <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=To%20know,%20is%20to%20know%20that%20you%20know%20nothing.%20Nothing%20but%20the%20art%20of%20self-ignorance.&author=He%20who%20embraced%20his%20own%20ignorance" /> </p>
-
-<h1 align="center"><img src="https://komarev.com/ghpvc/?username=moisestawachi" /></h1> -->
-
 
 
